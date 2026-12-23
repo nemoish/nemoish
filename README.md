@@ -1,7 +1,7 @@
 - 👋 Hola, soy Jaime.
 - 🎓 De profesión soy economista, pero me agrada analizar todo tipo de datos.
 - 👨🏻‍🎓 Ahorita estoy aprendiendo SQL... luego quiero aprender a implementar un webcrawler para automatizar el análisis de bases de datos con Python
-- 📫 jcasolv98@outlook.com
+- 📫 homoeconomikus52@gmail.com
 
 - ❓ Otras cosas random sobre mi:
 - 🤔 ¿Qué te gusta hacer❓ Me gusta leer ciencia ficción y fantasía histórica, salir en bicicleta y los videojuegos.
